@@ -90,7 +90,7 @@
   .center .lead{margin-left:auto;margin-right:auto}
 
   /* problem cards */
-  .prob-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+  .prob-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
   .prob{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px}
   .prob .ic{width:44px;height:44px;border-radius:12px;background:var(--gold-soft);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
   .prob .ic svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.8}
@@ -278,6 +278,7 @@
   .priv{max-width:640px;margin:30px auto 0;text-align:center;font-size:13px;color:#A9ADB6}
   .priv summary{cursor:pointer;display:inline-block;padding:8px 12px;text-decoration:underline;text-underline-offset:4px}
   .priv p{margin-top:10px;line-height:1.65}
+  @media(min-width:641px) and (max-width:1000px){.prob-grid{grid-template-columns:1fr 1fr}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 <!-- Pixel de Meta: solo mide en el dominio de Alan -->
@@ -350,6 +351,10 @@ fbq('track','PageView');
         <div class="ic"><svg viewBox="0 0 24 24"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg></div>
         <p><b>Empezar a invertir</b> con criterio, sabiendo por dónde comenzar y en qué.</p>
       </div>
+      <div class="prob rv">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15.5 3.6A9 9 0 0 1 20.4 8.5h-4.9z"/></svg></div>
+        <p><b>Diversificar tus inversiones</b> de forma correcta, si ya empezaste y querés seguir creciendo.</p>
+      </div>
     </div>
     <p class="prob-note rv">No se trata de ganar más, sino de administrar mejor lo que ya tenés. Ese es el trabajo que hacemos juntos.</p>
   </div>
@@ -417,19 +422,20 @@ fbq('track','PageView');
         <a class="btn btn-gold" href="https://wa.me/595972117233?text=Hola%20Alan,%20me%20interesa%20el%20plan%20mensual.">Agendar</a>
       </div>
 
-      <div class="pkg rv" onclick="pickPlan(this)">
-        <div class="pt">Intensivo</div>
-        <div class="pd">Para objetivos puntuales que no pueden esperar.</div>
+      <div class="pkg feat rv" onclick="pickPlan(this)">
+        <span class="pkg-badge">Opción sugerida</span>
+        <div class="pt">Trimestral</div>
+        <div class="pd">Para armar tu plan y sostenerlo con acompañamiento.</div>
         <div class="pick"><span class="box"></span>Elegir este plan</div>
-        <div class="price">Gs 1.600.000 <small>/ total</small></div>
-        <div class="pmeta">4 sesiones, 2 por mes</div>
+        <div class="price">Gs 1.350.000 <small>/ total</small></div>
+        <div class="pmeta">3 sesiones, 1 por mes</div>
         <ul>
-          <li>4 sesiones de hasta 90 minutos</li>
+          <li>3 sesiones de hasta 90 minutos</li>
           <li>Plan financiero personalizado</li>
-          <li>Ritmo acelerado de trabajo</li>
-          <li>Ideal para resolver algo urgente</li>
+          <li>Ajustes según cómo avanzás</li>
+          <li>Seguimiento durante 3 meses</li>
         </ul>
-        <a class="btn btn-gold" href="https://wa.me/595972117233?text=Hola%20Alan,%20me%20interesa%20el%20plan%20intensivo.">Agendar</a>
+        <a class="btn btn-gold" href="https://wa.me/595972117233?text=Hola%20Alan,%20me%20interesa%20el%20plan%20trimestral.">Agendar</a>
       </div>
 
       <div class="pkg rv" onclick="pickPlan(this)">
@@ -452,7 +458,7 @@ fbq('track','PageView');
       <div class="also-card rv">
         <div class="at">Charlas para empresas</div>
         <div class="ap">"Mejorá tu relación con el dinero": un taller práctico de bienestar financiero para tu equipo.</div>
-        <div class="apr">Desde Gs 2.200.000 (hasta 50 personas)</div>
+        <div class="apr">Desde Gs 2.200.000, hasta 25 personas por charla</div>
         <a href="https://wa.me/595972117233?text=Hola%20Alan,%20quiero%20info%20sobre%20la%20charla%20para%20empresas.">Consultar por WhatsApp →</a>
       </div>
     </div>
@@ -495,7 +501,7 @@ fbq('track','PageView');
     </div>
     <div class="qa">
       <div class="qa-q" onclick="toggleQA(this)">¿Para quién es esto?<span class="q-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></div>
-      <div class="qa-a"><div class="qa-a-in">Para cualquier persona o familia que quiera ordenar sus finanzas, organizar sus deudas o empezar a invertir con un plan claro y realista.</div></div>
+      <div class="qa-a"><div class="qa-a-in">Para cualquier persona o familia que quiera ordenar sus finanzas, organizar sus deudas, empezar a invertir o diversificar lo que ya invierte, con un plan claro y realista.</div></div>
     </div>
     <div class="qa">
       <div class="qa-q" onclick="toggleQA(this)">¿Necesito ganar mucho para consultar?<span class="q-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></div>
